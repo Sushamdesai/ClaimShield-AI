@@ -1,0 +1,15 @@
+SYNTHETIC REPAIR ESTIMATE
+Work order CS-1155-Q1
+Prepared by Parkway Collision Repair, Austin
+Customer  Kiran Tran
+Location  Austin
+Asset     Subaru Outback · CS10154
+Loss      Rear impact
+
+Itemized work (USD)
+  Repair bumper cover                        $ 2,150.00
+  Inspect beam and mounting brackets         $ 1,251.00
+  Finish materials                           $   509.00
+
+Total estimate: $3,910.00
+Scope covers the listed work. Additional damage requires a separately documented supplement.

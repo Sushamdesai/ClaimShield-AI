@@ -1,0 +1,15 @@
+SYNTHETIC REPAIR ESTIMATE
+Work order CS-1247-Q1
+Prepared by Evergreen Collision Repair, Fresno
+Customer  Gabriel Brooks
+Location  Fresno
+Asset     Honda Accord · CS10246
+Loss      Collision
+
+Itemized work (USD)
+  Refinish the damaged panel                 $ 2,904.00
+  Prepare and blend adjacent finish          $ 1,690.00
+  Paint and masking materials                $   686.00
+
+Total estimate: $5,280.00
+Scope covers the listed work. Additional damage requires a separately documented supplement.

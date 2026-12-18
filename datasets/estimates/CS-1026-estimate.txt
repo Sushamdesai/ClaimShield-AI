@@ -1,0 +1,15 @@
+SYNTHETIC REPAIR ESTIMATE
+Work order CS-1026-Q1
+Prepared by Stonebridge Auto Glass, Sacramento
+Customer  Ben Finch
+Location  Sacramento
+Asset     Toyota RAV4 · CS10025
+Loss      Windshield
+
+Itemized work (USD)
+  Replace windshield glass                   $ 2,285.00
+  Calibrate camera and sensors               $ 1,330.00
+  Urethane and molding                       $   540.00
+
+Total estimate: $4,155.00
+Scope covers the listed work. Additional damage requires a separately documented supplement.

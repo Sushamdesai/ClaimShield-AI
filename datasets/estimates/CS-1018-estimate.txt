@@ -1,0 +1,15 @@
+SYNTHETIC REPAIR ESTIMATE
+Work order CS-1018-Q1
+Prepared by Bridgeview Collision Repair, Sacramento
+Customer  Zoe Shah
+Location  Sacramento
+Asset     Kia Sportage · CS10017
+Loss      Side impact
+
+Itemized work (USD)
+  Repair side panel and door skin            $ 1,726.00
+  Align door and inspect latch               $ 1,004.00
+  Trim clips and paint                       $   409.00
+
+Total estimate: $3,139.00
+Scope covers the listed work. Additional damage requires a separately documented supplement.

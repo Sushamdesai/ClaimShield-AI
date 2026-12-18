@@ -1,0 +1,15 @@
+SYNTHETIC REPAIR ESTIMATE
+Work order CS-1013-Q1
+Prepared by Highland Collision Repair, Phoenix
+Customer  Linh Park
+Location  Phoenix
+Asset     Honda Accord · CS10012
+Loss      Collision
+
+Itemized work (USD)
+  Refinish the damaged panel                 $ 1,377.00
+  Prepare and blend adjacent finish          $   801.00
+  Paint and masking materials                $   326.00
+
+Total estimate: $2,504.00
+Scope covers the listed work. Additional damage requires a separately documented supplement.

@@ -1,0 +1,79 @@
+[
+  {
+    "file": "scratch.jpg",
+    "label": "scratch",
+    "title": "Silver car door shows signs of wear and tear during restoration work in an auto shop.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Silver_car_door_shows_signs_of_wear_and_tear_during_restoration_work_in_an_auto_shop.jpg",
+    "modifications": "Resized, metadata removed and recompressed.",
+    "sha256": "999147fc922f20a14f4cebf8cbfb0d4fb88af4b3eee05631bc2a2f39f2e24e8f"
+  },
+  {
+    "file": "dent.jpg",
+    "label": "dent",
+    "title": "Škoda Roomster Blue Dented.jpg",
+    "author": "AVDLCZ",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Roomster_Blue_Dented.jpg",
+    "modifications": "Resized, metadata removed and recompressed.",
+    "sha256": "c3ccc5fe854294083e8c1c1e64439d77d6a3fb29b9e87cc5f8175df913ee6b6b"
+  },
+  {
+    "file": "broken-bumper.jpg",
+    "label": "broken-bumper",
+    "title": "Jetta Mk. IV Bumper Damage.jpg",
+    "author": "TWikisto",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Jetta_Mk._IV_Bumper_Damage.jpg",
+    "modifications": "Resized, metadata removed and recompressed.",
+    "sha256": "43ce909ae7a5654f3a32c8bb0eaf01ed910e5a5b30adb84075c2d813947ada91"
+  },
+  {
+    "file": "windshield-damage.jpg",
+    "label": "windshield-damage",
+    "title": "2015-01-29 08 11 14 A cracked windshield in Elko, Nevada.JPG",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2015-01-29_08_11_14_A_cracked_windshield_in_Elko,_Nevada.JPG",
+    "modifications": "Resized, metadata removed and recompressed.",
+    "sha256": "22699adc34049f0a86b4fa06d0ce4adb237f2ceae95a52dec9028856dff9a765"
+  },
+  {
+    "file": "side-impact.jpg",
+    "label": "side-impact",
+    "title": "V06445P040.jpg",
+    "author": "Vehicle Research Safety Center, TRC Ohio, NHTSA",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:V06445P040.jpg",
+    "modifications": "Resized, metadata removed and recompressed.",
+    "sha256": "f0130358dd7a8174229cc29ed10e0b288eab84bb8e35370b09fc0a15d654be70"
+  },
+  {
+    "file": "rear-impact.jpg",
+    "label": "rear-impact",
+    "title": "Rear End Tesla Model X Collision Damage Repair.jpg",
+    "author": "Scientificranking",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_End_Tesla_Model_X_Collision_Damage_Repair.jpg",
+    "modifications": "Resized, metadata removed and recompressed.",
+    "sha256": "f89c035e64c2700d32e6d4bda84876476f7bc9f807f786afa1b83bc9ef8a0ab4"
+  },
+  {
+    "file": "water-damage.jpg",
+    "label": "water-damage",
+    "title": "Ceiling sheetrock damaged by water so paint was peeling.jpg",
+    "author": "Tomwsulcer",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Ceiling_sheetrock_damaged_by_water_so_paint_was_peeling.jpg",
+    "modifications": "Resized, metadata removed and recompressed.",
+    "sha256": "197dba05bba39326d3eb2f92499a0bc1f01a72fff0d37ea448de0903ab4e9d98"
+  }
+]

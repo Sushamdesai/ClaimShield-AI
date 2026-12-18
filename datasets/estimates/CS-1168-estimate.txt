@@ -1,0 +1,15 @@
+SYNTHETIC REPAIR ESTIMATE
+Work order CS-1168-Q1
+Prepared by Bridgeview Collision Repair, Seattle
+Customer  Rowan Ibrahim
+Location  Seattle
+Asset     Kia Sportage · CS10167
+Loss      Side impact
+
+Itemized work (USD)
+  Repair side panel and door skin            $ 2,571.00
+  Align door and inspect latch               $ 1,496.00
+  Trim clips and paint                       $   608.00
+
+Total estimate: $4,675.00
+Scope covers the listed work. Additional damage requires a separately documented supplement.

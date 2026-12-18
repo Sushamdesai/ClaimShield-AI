@@ -1,0 +1,88 @@
+name: claimshield-ai
+services:
+  init:
+    image: python:3.12-slim
+    network_mode: none
+    volumes:
+      - credentials:/run/claimshield
+    command: ["python", "-c", "import pathlib,secrets; p=pathlib.Path('/run/claimshield/neo4j'); p.exists() or p.write_text('neo4j/'+secrets.token_urlsafe(36))"]
+    restart: "no"
+  neo4j:
+    image: neo4j:5.26-community
+    depends_on:
+      init: {condition: service_completed_successfully}
+    environment:
+      NEO4J_AUTH_FILE: /run/claimshield/neo4j
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+      NEO4J_server_memory_pagecache_size: 192m
+    volumes:
+      - credentials:/run/claimshield:ro
+      - graph:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:7474 || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 36
+  chromadb:
+    image: chromadb/chroma:1.5.9
+    environment:
+      ANONYMIZED_TELEMETRY: "False"
+    volumes:
+      - vectors:/data
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    depends_on:
+      neo4j: {condition: service_healthy}
+      chromadb: {condition: service_started}
+    environment:
+      DATA_DIR: /var/lib/claimshield
+      DATABASE_URL: sqlite:////var/lib/claimshield/claims.sqlite3
+      DEMO_MODE: ${DEMO_MODE:-true}
+      AI_PROVIDER: ${AI_PROVIDER:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma3:4b}
+      AI_PASSPORT_BASE_URL: ${AI_PASSPORT_BASE_URL:-https://openai.generative.engine.capgemini.com/v1}
+      AI_PASSPORT_API_KEY: ${AI_PASSPORT_API_KEY:-}
+      AI_PASSPORT_MODEL: ${AI_PASSPORT_MODEL:-}
+      TWELVELABS_API_KEY: ${TWELVELABS_API_KEY:-}
+      TWELVELABS_BASE_URL: ${TWELVELABS_BASE_URL:-https://api.twelvelabs.io/v1.3}
+      TWELVELABS_MODEL: ${TWELVELABS_MODEL:-pegasus1.6}
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-}
+      ELEVENLABS_VOICE_ID: ${ELEVENLABS_VOICE_ID:-}
+      HF_HOME: /var/lib/claimshield/models
+      HF_HUB_DISABLE_XET: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      WHISPER_MODEL: ${WHISPER_MODEL:-tiny.en}
+      CHROMA_HOST: chromadb
+      CHROMA_PORT: 8000
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_AUTH_FILE: /run/claimshield/neo4j
+      ANONYMIZED_TELEMETRY: "False"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - records:/var/lib/claimshield
+      - credentials:/run/claimshield:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/openapi.json', timeout=5)"]
+      interval: 6s
+      timeout: 6s
+      retries: 45
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    depends_on:
+      backend: {condition: service_healthy}
+    ports:
+      - "127.0.0.1:${CLAIMSHIELD_PORT:-8180}:80"
+volumes:
+  credentials:
+  graph:
+  vectors:
+  records:
